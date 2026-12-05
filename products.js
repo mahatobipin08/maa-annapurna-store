@@ -111,7 +111,7 @@ const PRODUCTS = [
   {
     name: '<span class="notranslate" translate="no">Apple</span> Parmal Rice (Loose)',
     category: "Rice, Poha & Grains",
-    image: "images/apple-parmal-rice-loose.png",
+    image: "images/apple-parmal-rice.png",
     loose: true,
     pricePerKg: 0
   },
