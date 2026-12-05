@@ -110,6 +110,7 @@ const PRODUCTS = [
       { size: "Standard Pack", price:50 }
     ]
   },
+  /*
   {
     name: '<span class="notranslate" translate="no">Golden 1N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
@@ -117,7 +118,7 @@ const PRODUCTS = [
     variants: [
       { size: "30 Kg", price: 0 }
     ]
-  },  
+  }, 
   {
     name: '<span class="notranslate" translate="no">Golden 2N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
@@ -142,20 +143,13 @@ const PRODUCTS = [
       { size: "26 Kg", price: 0 }
     ]
   },
-  {
-    name: '<span class="notranslate" translate="no">Goldiee</span> Sewai',
-    category: "Rice, Poha & Grains",
-    image: "images/goldiee-sewai.png",
-    variants: [
-      { size: "Rs 10 Pouch", price: 10 }
-    ]
-  },
+  */
   {
     name: '<span class="notranslate" translate="no">India Gate</span> Basmati Rice',
     category: "Rice, Poha & Grains",
-    image: "images/indiagate-basmati.png",
+    image: "images/india-gate.png",
     variants: [
-      { size: "1 Kg", price: 0 }
+      { size: "1 Kg", price: 120 }
     ]
   },
   {
@@ -163,9 +157,10 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/jow.png",
     variants: [
-      { size: "Standard Pack", price: 0 }
+      { size: "Standard Pack", price: 100 }
     ]
   },
+/*
   {
     name: '<span class="notranslate" translate="no">Kalash</span> Parmal Rice (Bag)',
     category: "Rice, Poha & Grains",
@@ -197,12 +192,13 @@ const PRODUCTS = [
       { size: "26 Kg", price: 0 }
     ]
   },
+  */
   {
     name: "Kaynat Katarni Rice",
     category: "Rice, Poha & Grains",
     image: "images/kaynat-katarni.png",
     variants: [
-      { size: "Standard Bag", price: 0 }
+      { size: "Standard Bag", price: 1600 }
     ]
   },
   {
@@ -210,7 +206,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/lajawab-mansuri.png",
     variants: [
-      { size: "23 Kg", price: 0 }
+      { size: "23 Kg", price: 880 }
     ]
   },
   {
@@ -218,7 +214,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/lakho.png",
     variants: [
-      { size: "26 Kg", price: 0 }
+      { size: "26 Kg", price: 1600 }
     ]
   },
   {
@@ -228,6 +224,7 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+/*
   {
     name: "Lal Bazaar Rice",
     category: "Rice, Poha & Grains",
@@ -251,23 +248,24 @@ const PRODUCTS = [
       { size: "26 Kg", price: 0 }
     ]
   },
+  */
   {
     name: "Murmura",
     category: "Rice, Poha & Grains",
     image: "images/murmura.png",
-    variants: [
-      { size: "Standard Pack", price: 0 }
-    ]
+    loose: true,
+    pricePerKg: 60
   },
   {
     name: "Ramdana",
     category: "Rice, Poha & Grains",
     image: "images/ramdana.png",
     variants: [
-      { size: "200 gm", price: 0 },
-      { size: "300 gm", price: 0 }
+      { size: "200 gm", price: 45 },
+      { size: "300 gm", price: 55 }
     ]
   },
+/*
   {
     name: '<span class="notranslate" translate="no">Ripuraj</span> Rice (Bag)',
     category: "Rice, Poha & Grains",
@@ -283,13 +281,13 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+  */
   {
     name: "Sabudana (Chak)",
     category: "Rice, Poha & Grains",
     image: "images/sabudana.png",
-    variants: [
-      { size: "Standard Pack", price: 0 }
-    ]
+    loose: true,
+    pricePerKg: 100
   },
   {
     name: "Sathi Chawal",
@@ -306,7 +304,7 @@ const PRODUCTS = [
     variants: [
       { size: "Rs 10 Pouch", price: 10 },
       { size: "Roasted Rs 10 Pouch", price: 10 },
-      { size: "Standard Pack", price: 0 }
+      { size: "Standard Pack", price: 10 }
     ]
   },
   {
