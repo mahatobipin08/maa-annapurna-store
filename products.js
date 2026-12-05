@@ -11,10 +11,9 @@ const PRODUCTS = [
     category: "Atta & Flours",
     image: "images/aata.png",
     variants: [
-      { size: "5 Kg", price: 0 },
+      { size: "5 Kg", price: 190 },
       { size: "15 Kg", price: 0 },
       { size: "23 Kg", price: 0 },
-      { size: "50 Kg", price: 0 }
     ]
   },
   {
@@ -22,15 +21,7 @@ const PRODUCTS = [
     category: "Atta & Flours",
     image: "images/aata-loose.png",
     loose: true,
-    pricePerKg: 0
-  },
-  {
-    name: "Chakki Fresh Aata",
-    category: "Atta & Flours",
-    image: "images/chakki-fresh-aata.png",
-    variants: [
-      { size: "10 Kg", price: 0 }
-    ]
+    pricePerKg: 40
   },
   {
     name: "Besan (Matar)",
@@ -41,20 +32,20 @@ const PRODUCTS = [
     ]
   },
   {
-    name: "Besan (Loose)",
+    name: '<span class="notranslate" translate="no">Fortune</span> Besan (Loose)',
     category: "Atta & Flours",
     image: "images/besan-loose.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 130
   },
   {
     name: '<span class="notranslate" translate="no">Fortune</span> Besan',
     category: "Atta & Flours",
     image: "images/fortune-besan.png",
     variants: [
-      { size: "200 gm", price: 0 },
-      { size: "500 gm", price: 0 },
-      { size: "1 Kg", price: 0 }
+      { size: "200 gm", price: 30 },
+      { size: "500 gm", price: 65 },
+      { size: "1 Kg", price: 130 }
     ]
   },
   {
@@ -63,8 +54,7 @@ const PRODUCTS = [
     image: "images/ruchi-gehu-chawal.png",
     variants: [
       { size: "Rs 10 Pack", price: 10 },
-      { size: "500 gm", price: 0 },
-      { size: "1 Kg", price: 0 }
+      { size: "500 gm", price: 55 },
     ]
   },
   {
@@ -72,24 +62,23 @@ const PRODUCTS = [
     category: "Atta & Flours",
     image: "images/maida-loose.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 40
   },
   {
     name: '<span class="notranslate" translate="no">Rakesh</span> Sattu',
     category: "Atta & Flours",
-    image: "images/rakesh-sattu.png",
+    image: "images/sattu.png",
     variants: [
-      { size: "200 gm", price: 0 },
-      { size: "500 gm", price: 0 }
+      { size: "200 gm", price: 35 },
     ]
   },
   {
-    name: "Sooji (Packed)",
+ <!--   name: "Sooji (Packed)",
     category: "Atta & Flours",
     image: "images/sooji.png",
     variants: [
       { size: "500 gm", price: 0 }
-    ]
+    ]  -->
   },
   {
     name: "Sooji (Loose)",
