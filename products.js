@@ -305,6 +305,7 @@ const PRODUCTS = [
       { size: "Standard Pack", price: 10 }
     ]
   },
+  /*
   {
     name: '<span class="notranslate" translate="no">Super Gold</span> Rice (Bag)',
     category: "Rice, Poha & Grains",
@@ -320,6 +321,7 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+  */
   {
     name: "Teena Chawal",
     category: "Rice, Poha & Grains",
