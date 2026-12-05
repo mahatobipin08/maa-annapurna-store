@@ -12,8 +12,7 @@ const PRODUCTS = [
     image: "images/aata.png",
     variants: [
       { size: "5 Kg", price: 190 },
-      { size: "15 Kg", price: 0 },
-      { size: "23 Kg", price: 0 },
+      { size: "23 Kg", price: 780 },
     ]
   },
   {
@@ -69,7 +68,7 @@ const PRODUCTS = [
     category: "Atta & Flours",
     image: "images/sooji.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 44
   },
 
   // ==================== 2. RICE, POHA & GRAINS ====================
