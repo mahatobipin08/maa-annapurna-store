@@ -110,7 +110,6 @@ const PRODUCTS = [
       { size: "Standard Pack", price:50 }
     ]
   },
-  <!--
   {
     name: '<span class="notranslate" translate="no">Golden 1N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
@@ -119,7 +118,6 @@ const PRODUCTS = [
       { size: "30 Kg", price: 0 }
     ]
   },  
-  -->
   {
     name: '<span class="notranslate" translate="no">Golden 2N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
