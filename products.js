@@ -155,9 +155,8 @@ const PRODUCTS = [
     name: "Jow",
     category: "Rice, Poha & Grains",
     image: "images/jow.png",
-    variants: [
-      { size: "Standard Pack", price: 100 }
-    ]
+    loose: true,
+    pricePerKg: 100
   },
 /*
   {
