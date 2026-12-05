@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     name: "Maida (Loose)",
     category: "Atta & Flours",
-    image: "images/maida-loose.png",
+    image: "images/maida.png",
     loose: true,
     pricePerKg: 40
   },
@@ -67,7 +67,7 @@ const PRODUCTS = [
  {
     name: "Sooji (Loose)",
     category: "Atta & Flours",
-    image: "images/sooji-loose.png",
+    image: "images/sooji.png",
     loose: true,
     pricePerKg: 0
   },
@@ -194,9 +194,9 @@ const PRODUCTS = [
   },
   */
   {
-    name: "Kaynat Katarni Rice",
+    name: "Kayanat Katarni Rice",
     category: "Rice, Poha & Grains",
-    image: "images/kaynat-katarni.png",
+    image: "images/kayanat.png",
     variants: [
       { size: "Standard Bag", price: 1600 }
     ]
@@ -204,7 +204,7 @@ const PRODUCTS = [
   {
     name: "Lajawab Mansuri Rice",
     category: "Rice, Poha & Grains",
-    image: "images/lajawab-mansuri.png",
+    image: "images/lajawab-rice.png",
     variants: [
       { size: "23 Kg", price: 880 }
     ]
@@ -220,7 +220,7 @@ const PRODUCTS = [
   {
     name: "Lakho Rice (Loose)",
     category: "Rice, Poha & Grains",
-    image: "images/lakho-loose.png",
+    image: "images/lakho.png",
     loose: true,
     pricePerKg: 0
   },
