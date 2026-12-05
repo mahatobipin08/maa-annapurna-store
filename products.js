@@ -196,7 +196,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/kayanat.png",
     variants: [
-      { size: "Standard Bag", price: 1600 }
+      { size: "26 Kg", price: 1600 }
     ]
   },
   {
