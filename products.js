@@ -26,7 +26,7 @@ const PRODUCTS = [
   {
     name: '<span class="notranslate" translate="no">Fortune</span> Besan (Loose)',
     category: "Atta & Flours",
-    image: "images/besan-loose.png",
+    image: "images/fortune-besan.png",
     loose: true,
     pricePerKg: 130
   },
