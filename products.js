@@ -24,14 +24,6 @@ const PRODUCTS = [
     pricePerKg: 40
   },
   {
-    name: "Besan (Matar)",
-    category: "Atta & Flours",
-    image: "images/besan-matar.png",
-    variants: [
-      { size: "Standard Pack", price: 0 }
-    ]
-  },
-  {
     name: '<span class="notranslate" translate="no">Fortune</span> Besan (Loose)',
     category: "Atta & Flours",
     image: "images/besan-loose.png",
@@ -51,7 +43,7 @@ const PRODUCTS = [
   {
     name: '<span class="notranslate" translate="no">Ruchi</span> Gehu Chawal',
     category: "Atta & Flours",
-    image: "images/ruchi-gehu-chawal.png",
+    image: "images/ruchi.png",
     variants: [
       { size: "Rs 10 Pack", price: 10 },
       { size: "500 gm", price: 55 },
@@ -72,15 +64,7 @@ const PRODUCTS = [
       { size: "200 gm", price: 35 },
     ]
   },
-  {
- <!--   name: "Sooji (Packed)",
-    category: "Atta & Flours",
-    image: "images/sooji.png",
-    variants: [
-      { size: "500 gm", price: 0 }
-    ]  -->
-  },
-  {
+ {
     name: "Sooji (Loose)",
     category: "Atta & Flours",
     image: "images/sooji-loose.png",
@@ -94,7 +78,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/apple-parmal-rice.png",
     variants: [
-      { size: "28 Kg", price: 0 }
+      { size: "28 Kg", price: 980 }
     ]
   },
   {
@@ -102,39 +86,38 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/apple-parmal-rice.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 40
   },
   {
     name: "Chiwra (Loose)",
     category: "Rice, Poha & Grains",
-    image: "images/chiwra-loose.png",
+    image: "images/chiwra.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 40
   },
   {
-    name: '<span class="notranslate" translate="no">Hulas</span> Chiwra',
+    name: '<span class="notranslate" translate="no">Hulas</span> Nepali Chiwra',
     category: "Rice, Poha & Grains",
-    image: "images/hulas-chiwra.png",
-    variants: [
-      { size: "Standard Pack", price: 0 }
-    ]
+    image: "images/chiwra.png",
+    loose: true,
+    pricePerKg: 100
   },
   {
     name: "Daliya",
     category: "Rice, Poha & Grains",
     image: "images/daliya.png",
     variants: [
-      { size: "Standard Pack", price: 0 }
+      { size: "Standard Pack", price:50 }
     ]
   },
-  {
+<!--  {
     name: '<span class="notranslate" translate="no">Golden 1N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
     image: "images/golden-1n-rice.png",
     variants: [
       { size: "30 Kg", price: 0 }
     ]
-  },
+  },  -->
   {
     name: '<span class="notranslate" translate="no">Golden 2N</span> Basmati Rice',
     category: "Rice, Poha & Grains",
