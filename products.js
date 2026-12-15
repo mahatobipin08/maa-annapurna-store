@@ -106,7 +106,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/daliya.png",
     variants: [
-      { size: "Standard Pack", price:50 }
+      { size: "1 Pack - 300 gm", price:50 }
     ]
   },
   /*
@@ -220,7 +220,7 @@ const PRODUCTS = [
     category: "Rice, Poha & Grains",
     image: "images/lakho.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 60
   },
 /*
   {
@@ -281,27 +281,36 @@ const PRODUCTS = [
   },
   */
   {
-    name: "Sabudana (Chak)",
+    name: "Sabudana (Loose)",
     category: "Rice, Poha & Grains",
     image: "images/sabudana.png",
     loose: true,
     pricePerKg: 100
   },
   {
+    name: "Sabudana (Packet)",
+    category: "Rice, Poha & Grains",
+    image: "images/sabudana.png",
+    variants: [
+      { size: "500 gm Pack", price: 50 }
+    ]
+  },
+  /*
+  {
     name: "Sathi Chawal",
     category: "Rice, Poha & Grains",
     image: "images/sathi-chawal.png",
-    variants: [
-      { size: "Standard Pack", price: 0 }
-    ]
+    loose: true,
+    pricePerKg: 400
   },
+  */
   {
     name: "Sewai",
     category: "Rice, Poha & Grains",
     image: "images/sewai.png",
     variants: [
-      { size: "Rs 10 Pouch", price: 10 },
-      { size: "Roasted Rs 10 Pouch", price: 10 },
+      { size: "Goldiee Roasted Rs 10 pouch", price: 10 },
+      { size: "Bambino Roasted Rs 10 Pouch", price: 10 },
       { size: "Standard Pack", price: 10 }
     ]
   },
@@ -321,7 +330,6 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
-  */
   {
     name: "Teena Chawal",
     category: "Rice, Poha & Grains",
@@ -376,29 +384,29 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+  */
   {
     name: '<span class="notranslate" translate="no">Zeeba</span> Mini Mogra Basmati (Bag)',
     category: "Rice, Poha & Grains",
-    image: "images/zeeba-mini-mogra.png",
+    image: "images/zeeba-basmati.png",
     variants: [
-      { size: "5 Kg", price: 0 },
-      { size: "30 Kg", price: 0 }
+      { size: "30 Kg", price: 2000 }
     ]
   },
   {
     name: '<span class="notranslate" translate="no">Zeeba</span> Mini Mogra Basmati (Loose)',
     category: "Rice, Poha & Grains",
-    image: "images/zeeba-mini-mogra-loose.png",
+    image: "images/zeeba-basmati.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 70
   },
   {
     name: '<span class="notranslate" translate="no">Zeeba</span> Rozana Basmati Rice',
     category: "Rice, Poha & Grains",
-    image: "images/zeeba-rozana-basmati.png",
+    image: "images/zeeba-rozana.png",
     variants: [
-      { size: "1 Kg", price: 0 },
-      { size: "5 Kg", price: 0 }
+      { size: "1 Kg", price: 120 },
+      { size: "5 Kg", price: 590 }
     ]
   },
 
@@ -407,11 +415,10 @@ const PRODUCTS = [
     name: "Adauri",
     category: "Pulses, Lentils & Beans",
     image: "images/adauri.png",
-    variants: [
-      { size: "Regular", price: 0 },
-      { size: "Urad Daal", price: 0 }
-    ]
+    loose: true,
+    pricePerKg: 220
   },
+  /*
   {
     name: "Bakla Daal (Loose)",
     category: "Pulses, Lentils & Beans",
@@ -419,20 +426,22 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+  */
   {
-    name: "Chana Whole (Loose)",
+    name: "Khada Chana",
     category: "Pulses, Lentils & Beans",
     image: "images/chana.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 90
   },
   {
     name: "Chana Daal (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/chana-daal.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 110
   },
+  /*
   {
     name: "Hara Matar (Loose)",
     category: "Pulses, Lentils & Beans",
@@ -440,79 +449,75 @@ const PRODUCTS = [
     loose: true,
     pricePerKg: 0
   },
+  */
   {
     name: "Kabuli Chana (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/kabuli-chana.png",
     loose: true,
-    pricePerKg: 0
-  },
-  {
-    name: "Lal Masur Daal (Loose)",
-    category: "Pulses, Lentils & Beans",
-    image: "images/lal-masur-daal.png",
-    loose: true,
-    pricePerKg: 0
+    pricePerKg: 120
   },
   {
     name: "Masur Daal (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/masur-daal.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 90
   },
   {
     name: "Matar (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/matar.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 80
   },
   {
     name: "Moong Daal (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/moong-daal.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 110
   },
   {
     name: "Rahar Daal (Loose)",
     category: "Pulses, Lentils & Beans",
     image: "images/rahar-daal.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 140
   },
   {
     name: "Soyabean (Packed)",
     category: "Pulses, Lentils & Beans",
-    image: "images/soyabean.png",
+    image: "images/fortune-soyabean.png",
     variants: [
+      { size: "1 Kg Pack", price: 150 },
       { size: "Rs 10 Pack", price: 10 }
     ]
   },
   {
     name: "Soyabean (Loose)",
     category: "Pulses, Lentils & Beans",
-    image: "images/soyabean-loose.png",
+    image: "images/soyabean.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 160
   },
   {
     name: "Urad Daal With Skin (Loose)",
     category: "Pulses, Lentils & Beans",
-    image: "images/urad-daal-skin.png",
+    image: "images/urad-daal.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 120
   },
   {
     name: "Urad Daal Without Skin (Loose)",
     category: "Pulses, Lentils & Beans",
-    image: "images/urad-daal-dhuli.png",
+    image: "images/urad-daal1.png",
     loose: true,
-    pricePerKg: 0
+    pricePerKg: 150
   },
 
   // ==================== 4. REFINED & SOYABEAN OILS ====================
+  /*
   {
     name: '<span class="notranslate" translate="no">Amrit</span> Refined Oil',
     category: "Refined & Soyabean Oils",
@@ -521,14 +526,14 @@ const PRODUCTS = [
       { size: "1 Litre", price: 0 }
     ]
   },
+  */
   {
     name: '<span class="notranslate" translate="no">Best Choice</span> Refined Oil',
     category: "Refined & Soyabean Oils",
     image: "images/best-choice.png",
     variants: [
-      { size: "500 ml", price: 0 },
-      { size: "1 Litre", price: 0 },
-      { size: "15 Kg Tin", price: 0 }
+      { size: "500 ml", price: 70 },
+      { size: "1 Litre", price: 160 }
     ]
   },
   {
@@ -536,56 +541,21 @@ const PRODUCTS = [
     category: "Refined & Soyabean Oils",
     image: "images/fortune-refine.png",
     variants: [
-      { size: "500 ml", price: 0 },
-      { size: "910 gm", price: 0 },
-      { size: "5 Litre Jar", price: 0 },
-      { size: "15 Kg Tin", price: 0 }
-    ]
-  },
-  {
-    name: '<span class="notranslate" translate="no">Fortune</span> Soyabean Oil',
-    category: "Refined & Soyabean Oils",
-    image: "images/fortune-soyabean.png",
-    variants: [
-      { size: "1 Kg", price: 0 }
-    ]
-  },
-  {
-    name: '<span class="notranslate" translate="no">Kalika</span> Refined Oil (Local)',
-    category: "Refined & Soyabean Oils",
-    image: "images/kalika-refine.png",
-    variants: [
-      { size: "16 Kg", price: 0 }
-    ]
-  },
-  {
-    name: '<span class="notranslate" translate="no">Kolhu</span> Refined Oil',
-    category: "Refined & Soyabean Oils",
-    image: "images/kolhu-refine.png",
-    variants: [
-      { size: "5 Litre Jar", price: 0 }
+      { size: "500 ml", price: 95 },
+      { size: "910 gm", price: 180 },
+      { size: "15 Kg Tin", price: 2499 }
     ]
   },
 
   // ==================== 5. MUSTARD & OTHER EDIBLE OILS ====================
   {
-    name: "Amla Sarso Oil",
-    category: "Mustard & Other Edible Oils",
-    image: "images/amla-sarso.png",
-    variants: [
-      { size: "200 ml", price: 0 },
-      { size: "500 ml", price: 0 }
-    ]
-  },
-  {
     name: '<span class="notranslate" translate="no">Dhara</span> Mustard Oil',
     category: "Mustard & Other Edible Oils",
-    image: "images/dhara-mustard.png",
+    image: "images/dhara-sarso.png",
     variants: [
-      { size: "500 gm", price: 0 },
-      { size: "1 Litre Pouch", price: 0 },
-      { size: "5 Litre Jar", price: 0 },
-      { size: "15 Litre Tin", price: 0 }
+      { size: "500 gm", price: 110 },
+      { size: "1 Litre Pouch", price: 220 },
+      { size: "15 Litre Tin", price: 3400 }
     ]
   },
   {
@@ -593,8 +563,8 @@ const PRODUCTS = [
     category: "Mustard & Other Edible Oils",
     image: "images/emami-mustard.png",
     variants: [
-      { size: "500 ml", price: 0 },
-      { size: "1 Litre", price: 0 }
+      { size: "500 ml", price: 100 },
+      { size: "1 Litre", price: 200 }
     ]
   },
   {
